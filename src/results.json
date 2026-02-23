@@ -1,0 +1,152 @@
+{
+  "language": "hi",
+  "data_hash": "sha256:1909987dc2c0b654e5f1a876cd4ede73e9dbf20f0d5cfb9b3ca644d35893db74",
+  "stats": {
+    "num_docs": 1500,
+    "total_tokens": 1233448,
+    "vocab_size": 91824
+  },
+  "zipf": {
+    "alpha": 1.2182,
+    "r2": 0.9591
+  },
+  "heaps": {
+    "k": 5.4789,
+    "beta": 0.6943,
+    "r2": 0.9976
+  },
+  "compression": {
+    "method": "gap_vbyte",
+    "raw_bytes": 2362580,
+    "compressed_bytes": 709502,
+    "ratio": 3.3299
+  },
+  "queries": {
+    "count": 5,
+    "examples": [
+      {
+        "query": "चुनाव",
+        "type": "term",
+        "num_results": 151
+      },
+      {
+        "query": "प्रदूषण AND दिल्ली",
+        "type": "boolean",
+        "num_results": 19
+      },
+      {
+        "query": "क्रिकेट OR हॉकी",
+        "type": "boolean",
+        "num_results": 79
+      },
+      {
+        "query": "\"संयुक्त राज्य\"",
+        "type": "phrase",
+        "num_results": 126
+      },
+      {
+        "query": "फिल्म AND (हॉलीवुड OR बॉलीवुड)",
+        "type": "boolean",
+        "num_results": 0
+      }
+    ]
+  },
+  "tolerant": {
+    "k": 3,
+    "wildcard_examples": [
+      {
+        "pattern": "भार*",
+        "num_candidates": 56,
+        "num_matches": 56
+      },
+      {
+        "pattern": "*ारत",
+        "num_candidates": 8,
+        "num_matches": 8
+      },
+      {
+        "pattern": "भा*त",
+        "num_candidates": 18,
+        "num_matches": 18
+      }
+    ],
+    "option_examples": [
+      {
+        "latin": "namaste",
+        "native": "नमस्ते"
+      },
+      {
+        "latin": "dhanyavaad",
+        "native": "धन्यवाद"
+      },
+      {
+        "latin": "swagat",
+        "native": "स्वागत"
+      },
+      {
+        "latin": "bharat",
+        "native": "भारत"
+      },
+      {
+        "latin": "hindi",
+        "native": "हिंदी"
+      }
+    ],
+    "phonetic_examples": [
+      {
+        "surface": "आकास",
+        "phonetic_encoding": "आकास",
+        "matches": [
+          "आकाश"
+        ]
+      },
+      {
+        "surface": "कौसल",
+        "phonetic_encoding": "कौसल",
+        "matches": [
+          "कौशल"
+        ]
+      },
+      {
+        "surface": "घोर",
+        "phonetic_encoding": "गोर",
+        "matches": [
+          "गोर",
+          "घोर"
+        ]
+      },
+      {
+        "surface": "मठ",
+        "phonetic_encoding": "मट",
+        "matches": [
+          "मठ",
+          "मट"
+        ]
+      },
+      {
+        "surface": "सस्त्र",
+        "phonetic_encoding": "सस्त्र",
+        "matches": [
+          "शस्त्र"
+        ]
+      }
+    ],
+    "cross_script_examples": [
+      {
+        "telugu": "భారత్",
+        "devanagari": "भारत्",
+        "in_index": false
+      },
+      {
+        "telugu": "నమస్తే",
+        "devanagari": "नमस्ते",
+        "in_index": false
+      },
+      {
+        "telugu": "హిందీ",
+        "devanagari": "हिंदी",
+        "in_index": false
+      }
+    ]
+  }
+}
